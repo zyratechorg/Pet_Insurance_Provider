@@ -78,3 +78,28 @@ html[dir="rtl"] .back-to-top {
   right: auto;
   left: 32px;
 }
+
+/* Coverage cards — force right alignment in RTL */
+html[dir="rtl"] .stagger-item h3,
+body.rtl .stagger-item h3,
+html[dir="rtl"] .stagger-item p,
+body.rtl .stagger-item p {
+  text-align: right;
+}
+
+/* Coverage cards — swap Dogs/Cats card order in RTL */
+html[dir="rtl"] .coverage-pets-grid,
+body.rtl .coverage-pets-grid {
+  direction: ltr;
+  /* reset so card internals don't double-flip */
+}
+
+html[dir="rtl"] .coverage-pets-grid .stagger-item:first-child,
+body.rtl .coverage-pets-grid .stagger-item:first-child {
+  order: 2;
+}
+
+html[dir="rtl"] .coverage-pets-grid .stagger-item:last-child,
+body.rtl .coverage-pets-grid .stagger-item:last-child {
+  order: 1;
+}

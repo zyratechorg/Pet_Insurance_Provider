@@ -1145,6 +1145,18 @@
         .sidebar-heading:first-of-type {
             margin-top: 16px;
         }
+
+        /* Mobile specific style for navbar action spacing */
+        @media (max-width: 768px) {
+            .navbar .nav-actions {
+                gap: 4px !important;
+            }
+            .navbar .icon-btn {
+                width: 32px !important;
+                height: 32px !important;
+                font-size: 1.05rem !important;
+            }
+        }
     </style>
 </head>
 
@@ -1172,6 +1184,9 @@
                 </button>
                 <button class="icon-btn rtl-toggle" aria-label="Toggle RTL">
                     <i class="ph ph-arrows-left-right"></i>
+                </button>
+                <button class="icon-btn profile-btn" aria-label="View Profile" onclick="document.querySelector('.sidebar-link[data-target=\'view-settings\']').click();">
+                    <i class="ph ph-user"></i>
                 </button>
             </div>
         </div>
